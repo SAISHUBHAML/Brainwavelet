@@ -1,0 +1,16 @@
+name: ABIDE
+path: ./BWN/data/
+
+# Removed or commented out as we are using dummy data
+# train_valid_data: ./BWN/data/cmor_train_valid_CWT_TR5.pkl
+# test_data: ./BWN/data/cmor_test_CWT_TR5.pkl
+
+# Ratios for data splitting in the main script
+# Only `valid_set` is used in main.py for splitting
+valid_set: 0.1 # This value is used to calculate cfg.val_length
+
+n_channels: 200  # Ensure this matches your dummy data
+n_frequencies: 5 # Ensure this matches your dummy data
+n_times: 78      # Ensure this matches your dummy data
+
+n_classes: 2

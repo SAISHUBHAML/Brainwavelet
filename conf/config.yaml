@@ -1,0 +1,18 @@
+defaults:
+  - dataset: ABIDE
+  - model: bwn
+  - optimizer: adam
+  - training: basic
+
+main_path: ./BWN
+checkpoints: ./BWN/checkpoints
+
+gpu: "mps"  # <-- ADD THIS LINE BACK
+
+seed: 42
+test: false 
+
+n_fold: 5
+
+wandb: false
+project: ABIDE_BWN
