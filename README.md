@@ -1,3 +1,4 @@
+# Reproduction of BrainWaveNet (Jeong et al., MICCAI 2024) 
 # BrainWaveNet: Wavelet-based Transformer for Autism Spectrum Disorder Diagnosis (MICCAI'24 Oral)
 
 <p align="center"><img src = "https://github.com/ayjxxng/BrainWaveNet/assets/113572871/37dfa68c-a5c8-4e83-a846-e53fe060b74b" width="85%" height="85%"></p>
